@@ -1,9 +1,9 @@
 export const newsAndUpdates = [
   {
-    title: 'Festive Menu',
-    description: 'Festive dining Ali Bey style.',
-    image: '/images/news/festive-menu.jpg',
-    link: '/festive-menu.pdf',
+    title: 'New Year\'s Eve Party',
+    description: 'Celebrate with a live DJ till late. Set menu £60 per person.',
+    image: '/images/news/new-year-party.jpg',
+    link: '',
   },
   {
     title: 'Lunch Menu',
